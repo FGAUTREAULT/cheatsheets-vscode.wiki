@@ -4,11 +4,11 @@ _Article written by Fabien GAUTREAULT on March 2021_
 
 # Settings
 ## Keyboard Reference Sheets
-Download the keyboard shortcut reference sheet for your platform ([https://go.microsoft.com/fwlink/?linkid=832143](macOs), [https://go.microsoft.com/fwlink/?linkid=832145](Windows), [https://go.microsoft.com/fwlink/?linkid=832144](Linux)).
+Download the keyboard shortcut reference sheet for your platform ([macOs](https://go.microsoft.com/fwlink/?linkid=832143), [Windows](https://go.microsoft.com/fwlink/?linkid=832145), [Linux](https://go.microsoft.com/fwlink/?linkid=832144)).
 
 # Extensions
 ## Keymaps
-Are you used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to Preferences > Keymap Extensions to see the current list on the [https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads](MarketPlace).
+Are you used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to Preferences > Keymap Extensions to see the current list on the [MarketPlace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads).
 >_https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings_
 
 # Resources
