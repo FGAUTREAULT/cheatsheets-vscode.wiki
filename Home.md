@@ -19,6 +19,14 @@ Instructions for Windows:
 4. Restart your editor.
 > _https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions_
 
+## Favorite config
+`{
+"editor.formatOnPaste": true,
+"editor.fontSize": 14,
+"window.zoomLevel": 5,
+"editor.formatOnSave": true,
+}`
+
 # Extensions
 ## Keymaps
 Are you used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to Preferences > Keymap Extensions to see the current list on the [MarketPlace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads).
