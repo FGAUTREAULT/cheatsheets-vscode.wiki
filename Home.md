@@ -10,6 +10,9 @@ Download the keyboard shortcut reference sheet for your platform ([macOs](https:
 Instructions for Windows:
 1. Install chocolatey
 `Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+> _https://chocolatey.org/install_
+2. Use chocolatey: `choco install firacode`
+> _https://github.com/tonsky/FiraCode/wiki/Installing_
 
 # Extensions
 ## Keymaps
