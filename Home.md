@@ -21,11 +21,18 @@ Instructions for Windows:
 
 ## Favorite config
 `{
-"editor.formatOnPaste": true,
-"editor.fontSize": 14,
-"window.zoomLevel": 5,
-"editor.formatOnSave": true,
+    "editor.fontFamily": "'Fira Code'",
+    "editor.fontLigatures": true,
+    "editor.formatOnPaste": true,
+    "editor.formatOnSave": true,
+    "editor.insertSpaces": true,
+    "editor.fontSize": 14,
+    "window.zoomLevel": 0,
+    "files.autoSave": "off"
 }`
+> _https://code.visualstudio.com/docs/getstarted/settings_
+
+You can also add specific settings by language with `"[languageid]": { ... }`
 
 # Extensions
 ## Keymaps
