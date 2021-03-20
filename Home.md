@@ -37,7 +37,21 @@ You can also add specific settings by language with `"[languageid]": { ... }`
 # Extensions
 ## Keymaps
 Are you used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to Preferences > Keymap Extensions to see the current list on the [MarketPlace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads).
->_https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings_
+> _https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings_
+
+## Remote development
+### Remote SSH
+To connect to a distant machine from your VSCode
+> _https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh_
+### Remote WSL
+To code directly on you WSL (Windows Subsystem Linux)
+> _https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-wsl_
+### Remote Containers
+To develop containers directly on windows. Very useful also for IAC.
+> _https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers_
+
+## Community
+> _https://github.com/viatsko/awesome-vscode_
 
 # Resources
 > _https://github.com/microsoft/vscode-tips-and-tricks_
