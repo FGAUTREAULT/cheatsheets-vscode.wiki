@@ -13,6 +13,11 @@ Instructions for Windows:
 > _https://chocolatey.org/install_
 2. Use chocolatey: `choco install firacode`
 > _https://github.com/tonsky/FiraCode/wiki/Installing_
+3. Edit settings.json of VSCode:
+`"editor.fontFamily": "Fira Code",
+"editor.fontLigatures": true,`
+4. Restart your editor.
+> _https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions_
 
 # Extensions
 ## Keymaps
