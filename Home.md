@@ -55,7 +55,7 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 > _https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory_
 
 ### GIT Flow
-> _https://marketplace.visualstudio.com/items?itemName=vector-of-bool.gitflow_
+> _https://marketplace.visualstudio.com/items?itemName=buianhthang.gitflow_
 
 ### GIT PR
 > _https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github_
