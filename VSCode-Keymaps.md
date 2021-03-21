@@ -24,10 +24,14 @@ Reminder for my favorite keymaps (including eclipse keymap).
 * Find references: `CTRL + SHIFT + G`
 * Go to line: `CTRL + L`
 * Remove unused imports: `CTRL + SHIFT + O`
+* Refactor actions: `ALT + SHIFT + E` (User keybinding.json)
 
 # Debug
 * Toggle Breakpoint: `CTRL + SHIFT + B`
 
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
+
 > _https://go.microsoft.com/fwlink/?linkid=832145_
+
+> _https://code.visualstudio.com/docs/getstarted/keybindings_
