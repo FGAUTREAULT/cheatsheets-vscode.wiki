@@ -9,7 +9,7 @@ Download the keyboard shortcut reference sheet for your platform ([macOs](https:
 ## FiraCode font
 Instructions for Windows:
 1. Install chocolatey
-`Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))`
+<pre>Set-ExecutionPolicy Bypass -Scope Process -Force; [System.Net.ServicePointManager]::SecurityProtocol = [System.Net.ServicePointManager]::SecurityProtocol -bor 3072; iex ((New-Object System.Net.WebClient).DownloadString('https://chocolatey.org/install.ps1'))</pre>
 > _https://chocolatey.org/install_
 2. Use chocolatey: `choco install firacode`
 > _https://github.com/tonsky/FiraCode/wiki/Installing_
@@ -20,7 +20,7 @@ Instructions for Windows:
 > _https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions_
 
 ## Favorite config
-`{
+<pre>{
     "editor.fontFamily": "'Fira Code'",
     "editor.fontLigatures": true,
     "editor.formatOnPaste": true,
@@ -29,7 +29,7 @@ Instructions for Windows:
     "editor.fontSize": 14,
     "window.zoomLevel": 0,
     "files.autoSave": "off"
-}`
+}</pre>
 > _https://code.visualstudio.com/docs/getstarted/settings_
 
 You can also add specific settings by language with `"[languageid]": { ... }`
