@@ -3,7 +3,7 @@
 Reminder for config debug in VSCode
 
 # FileSystem
-```json
+```yaml
 {
     // Use IntelliSense to learn about possible attributes.
     // Hover to view descriptions of existing attributes.
