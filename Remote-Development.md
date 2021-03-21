@@ -27,6 +27,7 @@ Steps:
 * Type `bash` in terminal and you will be prompted Linux Distribution.
 * Mode to the required folder and type `code .` to open a new window of VSCode in WSL for this folder.
 * **OR** select _**Open Folder in WSL**_ to develop from this folder directly on ubuntu.
+* Once finished, you now see a `><WSL` indicator in the bottom left corner, and you'll be able to use VS Code as you would normally!
 > _https://code.visualstudio.com/docs/remote/wsl_
 
 # Remote Container
