@@ -63,7 +63,7 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ## [Debug](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/VSCode-Debug)
 > _https://code.visualstudio.com/docs/editor/debugging_
 
-## Remote development
+## [Remote Development](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/Remote-Development)
 ### Remote SSH
 To connect to a distant machine from your VSCode
 > _https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-ssh_
