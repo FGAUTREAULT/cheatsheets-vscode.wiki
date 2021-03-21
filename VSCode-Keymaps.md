@@ -1,4 +1,4 @@
-_[Back to Home](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki)_
+<< _[Back to Home](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki)_
 
 Reminder for my favorite keymaps (including eclipse keymap).
 
