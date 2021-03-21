@@ -38,6 +38,9 @@ You can also add specific settings by language with `"[languageid]": { ... }`
 ## [Eclipse Keymap](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/VSCode-Keymaps)
 Are you used to keyboard shortcuts from another editor? You can install a Keymap extension that brings the keyboard shortcuts from your favorite editor to VS Code. Go to Preferences > Keymap Extensions to see the current list on the [MarketPlace](https://marketplace.visualstudio.com/search?target=VSCode&category=Keymaps&sortBy=Downloads).
 > _https://marketplace.visualstudio.com/items?itemName=alphabotsec.vscode-eclipse-keybindings_
+## Lint
+### ESLint
+> _https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint_
 
 ## Remote development
 ### Remote SSH
