@@ -23,4 +23,7 @@ Steps:
 * Stop distribution: `wsl --terminate Ubuntu-20.04`
 * Stop WSL: `wsl --shutdown`
 
+## Dev
+> _https://code.visualstudio.com/docs/remote/wsl_
+
 # Remote Container
