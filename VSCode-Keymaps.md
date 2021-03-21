@@ -12,6 +12,7 @@ Reminder for my favorite keymaps (including eclipse keymap).
 * Open Keybindings: <kbd>CTRL + K CTRL + S</kbd> > ... button will show User or Extension shortcuts
 * Open in Windows explorer: <kbd>ALT + SHIFT + R</kbd>
 * Save All: <kbd>CTRL + SHIFT + S</kbd>
+* Open All Commands: <kbd>CTRL + SHIFT + P</kbd>
 
 # Navigation
 * Switch to explorer view: <kbd>CTRL + SHIFT + E</kbd>
