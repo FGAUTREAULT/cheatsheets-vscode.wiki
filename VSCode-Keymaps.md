@@ -43,6 +43,9 @@ Reminder for my favorite keymaps (including eclipse keymap).
 * Column edition: Clic end of code bloc + hold `ALT + SHIFT` + Clic start of code bloc
 > _https://code.visualstudio.com/docs/editor/codebasics#_column-box-selection_
 
+# Markdown (Readme)
+* Open Preview: `CTRL + SHIFT + V`
+
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
 
