@@ -53,6 +53,8 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ## GIT
 > _https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory_
 
+> _https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github_
+
 ## Remote development
 ### Remote SSH
 To connect to a distant machine from your VSCode
