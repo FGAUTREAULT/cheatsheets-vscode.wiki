@@ -24,6 +24,8 @@ Steps:
 * Stop WSL: `wsl --shutdown`
 
 ## Dev
+Type `bash` in terminal and you will be prompted Linux Distribution.
+Select _**Open Folder in WSL**_ to develop from this folder directly on ubuntu.
 > _https://code.visualstudio.com/docs/remote/wsl_
 
 # Remote Container
