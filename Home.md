@@ -20,7 +20,8 @@ Instructions for Windows:
 > _https://github.com/tonsky/FiraCode/wiki/VS-Code-Instructions_
 
 ## Favorite config
-<pre>{
+```yaml
+{
     "editor.fontFamily": "'Fira Code'",
     "editor.fontLigatures": true,
     "editor.formatOnPaste": true,
@@ -29,7 +30,8 @@ Instructions for Windows:
     "editor.fontSize": 14,
     "window.zoomLevel": 0,
     "files.autoSave": "off"
-}</pre>
+}
+```
 > _https://code.visualstudio.com/docs/getstarted/settings_
 
 You can also add specific settings by language with `"[languageid]": { ... }`
@@ -59,6 +61,7 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 > _https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github_
 
 ## [Debug](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/VSCode-Debug)
+> _https://code.visualstudio.com/docs/editor/debugging_
 
 ## Remote development
 ### Remote SSH
