@@ -1,11 +1,32 @@
 Reminder for my favorite keymaps (including eclipse keymap).
 
-# Editor
+# IDE
 * Open terminal: `CTRL + ù`
 * Open side editor: `CTRL + 2`
-* Search file: `CTRL + P`
+* Open file: `CTRL + P`*
+* Close all: `CTRL + SHIFT + W`
+* Zoom in/out: `CTRL + +/-`
+* Open type: `` CTRL + T
 
 # Navigation
 * Switch to explorer view: `CTRL + SHIFT + E`
 * Switch to search view: `CTRL + H`
 * Navigate in history: `CTRL + TAB`
+* Navigate back/front: `ALT + RIGHT` or `ALT + LEFT`
+
+# Edition
+* Move a line: `ALT + UP` or `ALT + DOWN`
+* Delete line: `CTRL + D`
+* Comment line: `CTRL + /`
+* Duplicate line: `ALT + SHIFT + DOWN`
+* Rename: `ALT + SHIFT + R`
+* Reference callers: `ALT + SHIFT + H`
+* Find references: `CTRL + SHIFT + G`
+* Go to line: `CTRL + L`
+* Remove unused imports: `CTRL + SHIFT + O`
+
+# Debug
+* Toggle Breakpoint: `CTRL + SHIFT + B`
+
+# Create your own key bindings
+> _https://code.visualstudio.com/docs/editor/refactoring_
