@@ -30,3 +30,4 @@ Reminder for my favorite keymaps (including eclipse keymap).
 
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
+> _https://go.microsoft.com/fwlink/?linkid=832145_
