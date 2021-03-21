@@ -41,6 +41,8 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ## Lint
 ### ESLint
 > _https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint_
+### Prettier
+> _https://marketplace.visualstudio.com/items?itemName=rvest.vs-code-prettier-eslint_
 
 ## Remote development
 ### Remote SSH
