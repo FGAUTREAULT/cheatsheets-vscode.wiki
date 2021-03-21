@@ -10,7 +10,17 @@ Steps:
 
 # Remote WSL
 ## Install WSL for Windows
+> _https://docs.microsoft.com/en-us/windows/wsl/install-win10_
 
 ## Install Linux
+1. Go to Windows store
+2. Choose your distribution (Ubuntu 20.04)
+3. Launch it and create user root
+
+## Commands
+* List distribution: `wsl --list`
+* Start distribution: `wsl -d Ubuntu-20.04` or just `wsl` if you have only one
+* Stop distribution: `wsl --terminate Ubuntu-20.04`
+* Stop WSL: `wsl --shutdown`
 
 # Remote Container
