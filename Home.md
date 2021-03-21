@@ -44,6 +44,12 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ### Prettier
 > _https://marketplace.visualstudio.com/items?itemName=rvest.vs-code-prettier-eslint_
 
+## Snippets
+### Emmet
+> _https://code.visualstudio.com/docs/languages/html#_emmet-snippets_
+
+> _https://docs.emmet.io/cheat-sheet/_
+
 ## Remote development
 ### Remote SSH
 To connect to a distant machine from your VSCode
