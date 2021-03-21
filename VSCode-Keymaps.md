@@ -7,6 +7,7 @@ Reminder for my favorite keymaps (including eclipse keymap).
 * Close all: `CTRL + SHIFT + W`
 * Zoom in/out: `CTRL + +/-`
 * Open type: `` CTRL + T
+* Open Keybindings: `CTRL + K CTRL + S` > ... button will show User or Extension shortcuts
 
 # Navigation
 * Switch to explorer view: `CTRL + SHIFT + E`
