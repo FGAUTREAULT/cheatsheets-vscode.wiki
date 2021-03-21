@@ -41,8 +41,6 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ## Lint
 ### ESLint
 > _https://marketplace.visualstudio.com/items?itemName=dbaeumer.vscode-eslint_
-### Prettier
-> _https://marketplace.visualstudio.com/items?itemName=rvest.vs-code-prettier-eslint_
 
 ## Snippets
 ### Emmet
@@ -59,6 +57,8 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 
 ### GIT PR
 > _https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github_
+
+## [Debug](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/VSCode-Debug)
 
 ## Remote development
 ### Remote SSH
