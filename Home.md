@@ -50,6 +50,9 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 
 > _https://docs.emmet.io/cheat-sheet/_
 
+## GIT
+> _https://marketplace.visualstudio.com/items?itemName=donjayamanne.githistory_
+
 ## Remote development
 ### Remote SSH
 To connect to a distant machine from your VSCode
