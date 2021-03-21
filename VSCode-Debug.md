@@ -19,3 +19,7 @@ Reminder for config debug in VSCode
     ]
 }
 ```
+
+#LogPoints
+Useful to debug live production server you can't stop.
+> _https://code.visualstudio.com/docs/editor/debugging#_logpoints_
