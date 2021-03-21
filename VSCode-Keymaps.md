@@ -41,6 +41,7 @@ Reminder for my favorite keymaps (including eclipse keymap).
 * Add multi-line cursor for all reference: `CTRL + SHIFT + L`
 * Add new multi-line cursor: `ALT + CLIC`
 * Column edition: Clic end of code bloc + hold `ALT + SHIFT` + Clic start of code bloc
+> _https://code.visualstudio.com/docs/editor/codebasics#_column-box-selection_
 
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
