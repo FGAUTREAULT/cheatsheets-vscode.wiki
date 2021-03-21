@@ -3,48 +3,48 @@
 Reminder for my favorite keymaps (including eclipse keymap).
 
 # IDE
-* Open terminal: `CTRL + ù`
-* Open side editor: `CTRL + 2`
-* Open file: `CTRL + P`*
-* Close all: `CTRL + SHIFT + W`
-* Zoom in/out: `CTRL + +/-`
-* Open type: `` CTRL + T
-* Open Keybindings: `CTRL + K CTRL + S` > ... button will show User or Extension shortcuts
-* Open in Windows explorer: `ALT + SHIFT + R`
-* Save All: `CTRL + SHIFT + S`
+* Open terminal: <kbd>CTRL + ù</kbd>
+* Open side editor: <kbd>CTRL + 2</kbd>
+* Open file: <kbd>CTRL + P</kbd>*
+* Close all: <kbd>CTRL + SHIFT + W</kbd>
+* Zoom in/out: <kbd>CTRL + +/-</kbd>
+* Open type: <kbd>CTRL + T</kbd>
+* Open Keybindings: <kbd>CTRL + K CTRL + S</kbd> > ... button will show User or Extension shortcuts
+* Open in Windows explorer: <kbd>ALT + SHIFT + R</kbd>
+* Save All: <kbd>CTRL + SHIFT + S</kbd>
 
 # Navigation
-* Switch to explorer view: `CTRL + SHIFT + E`
-* Switch to search view: `CTRL + H`
-* Navigate in history: `CTRL + TAB`
-* Navigate back/front: `ALT + RIGHT` or `ALT + LEFT`
+* Switch to explorer view: <kbd>CTRL + SHIFT + E</kbd>
+* Switch to search view: <kbd>CTRL + H</kbd>
+* Navigate in history: <kbd>CTRL + TAB</kbd>
+* Navigate back/front: <kbd>ALT + RIGHT</kbd> or <kbd>ALT + LEFT</kbd>
 
 # Edition
-* Move a line: `ALT + UP` or `ALT + DOWN`
-* Delete line: `CTRL + D`
-* Comment line: `CTRL + /`
-* Duplicate line: `ALT + SHIFT + DOWN`
-* Rename: `ALT + SHIFT + R`
-* Reference callers: `ALT + SHIFT + H`
-* Find references: `CTRL + SHIFT + G`
-* Go to line: `CTRL + L`
-* Remove unused imports: `CTRL + SHIFT + O`
-* Refactor actions: `ALT + SHIFT + E` (User keybinding.json)
+* Move a line: <kbd>ALT + UP</kbd> or <kbd>ALT + DOWN</kbd>
+* Delete line: <kbd>CTRL + D</kbd>
+* Comment line: <kbd>CTRL + /</kbd>
+* Duplicate line: <kbd>ALT + SHIFT + DOWN</kbd>
+* Rename: <kbd>ALT + SHIFT + R</kbd>
+* Reference callers: <kbd>ALT + SHIFT + H</kbd>
+* Find references: <kbd>CTRL + SHIFT + G</kbd>
+* Go to line: <kbd>CTRL + L</kbd>
+* Remove unused imports: <kbd>CTRL + SHIFT + O</kbd>
+* Refactor actions: <kbd>ALT + SHIFT + E</kbd> (User keybinding.json)
 
 # Debug
-* Toggle Breakpoint: `CTRL + SHIFT + B`
+* Toggle Breakpoint: <kbd>CTRL + SHIFT + B</kbd>
 
 # Multi-line edition
-* Toggle multi-line: `CTRL + SHIFT + C`
-* Add multi-line cursor above: `CTRL + SHIFT + UP`
-* Add multi-line cursor below: `CTRL + SHIFT + DOWN`
-* Add multi-line cursor for all reference: `CTRL + SHIFT + L`
-* Add new multi-line cursor: `ALT + CLIC`
-* Column edition: Clic end of code bloc + hold `ALT + SHIFT` + Clic start of code bloc
+* Toggle multi-line: <kbd>CTRL + SHIFT + C</kbd>
+* Add multi-line cursor above: <kbd>CTRL + SHIFT + UP</kbd>
+* Add multi-line cursor below: <kbd>CTRL + SHIFT + DOWN</kbd>
+* Add multi-line cursor for all reference: <kbd>CTRL + SHIFT + L</kbd>
+* Add new multi-line cursor: <kbd>ALT + CLIC</kbd>
+* Column edition: Clic end of code bloc + hold <kbd>ALT + SHIFT</kbd> + Clic start of code bloc
 > _https://code.visualstudio.com/docs/editor/codebasics#_column-box-selection_
 
 # Markdown (Readme)
-* Open Preview: `CTRL + SHIFT + V`
+* Open Preview: <kbd>CTRL + SHIFT + V</kbd>
 
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
@@ -54,7 +54,7 @@ Reminder for my favorite keymaps (including eclipse keymap).
 > _https://code.visualstudio.com/docs/getstarted/keybindings_
 
 # Custom keybindings.json
-`// Place your key bindings in this file to override the defaultsauto[]
+<pre>// Place your key bindings in this file to override the defaultsauto[]
 [
     {
         "key": "shift+alt+e",
@@ -90,4 +90,4 @@ Reminder for my favorite keymaps (including eclipse keymap).
         "command": "-editor.action.insertCursorBelow",
         "when": "editorTextFocus"
     }
-]`
+]</pre>
