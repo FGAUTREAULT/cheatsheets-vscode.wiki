@@ -34,6 +34,13 @@ Reminder for my favorite keymaps (including eclipse keymap).
 # Debug
 * Toggle Breakpoint: `CTRL + SHIFT + B`
 
+# Multi-line edition
+* Toggle multi-line: `CTRL + SHIFT + C`
+* Add multi-line cursor above: `CTRL + SHIFT + UP`
+* Add multi-line cursor below: `CTRL + SHIFT + DOWN`
+* Add multi-line cursor for all reference: `CTRL + SHIFT + L`
+* Add new multi-line cursor: `ALT + CLIC`
+
 # Create your own key bindings
 > _https://code.visualstudio.com/docs/editor/refactoring_
 
