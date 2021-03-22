@@ -40,5 +40,14 @@ git config --global core.filemode false
 
 
 # Remote Container
+## Installation
 1. Install docker desktop
 > _https://www.docker.com/products/docker-desktop_
+2. Restart
+3. Reopen folder in container
+
+## Dev
+It will create a devcontainer.json giving you the base, DockerFile & extensions you are using.
+Add more extensions based on what you are developping in this container (Angular, Java, Docker, etc.)
+Modify DockerFile if you would like to have more precise environnement (python packages, tool, etc.)
+You're all set!
