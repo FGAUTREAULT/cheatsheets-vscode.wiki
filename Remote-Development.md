@@ -32,7 +32,7 @@ Steps:
 
 ## Troubleshooting
 ### All files to commit
-Problem with the difference between Windows and Linux ending file character
+Problem with the difference between Windows and Linux ending file character & file permissions.
 <pre>
 git config --global core.autocrlf true
 git config --global core.filemode false
