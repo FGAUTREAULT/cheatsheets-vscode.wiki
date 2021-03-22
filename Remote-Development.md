@@ -36,3 +36,5 @@ Problem with the difference between Windows and Linux ending file character
 <pre>git config --global core.autocrlf true</pre>
 
 # Remote Container
+1. Install docker desktop
+> _https://www.docker.com/products/docker-desktop_
