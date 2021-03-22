@@ -30,4 +30,9 @@ Steps:
 * Once finished, you now see a `><WSL` indicator in the bottom left corner, and you'll be able to use VS Code as you would normally!
 > _https://code.visualstudio.com/docs/remote/wsl_
 
+## Troubleshooting
+### All files to commit
+Problem with the difference between Windows and Linux ending file character
+<pre>git config --global core.autocrlf true</pre>
+
 # Remote Container
