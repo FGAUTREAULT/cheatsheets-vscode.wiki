@@ -60,6 +60,9 @@ Are you used to keyboard shortcuts from another editor? You can install a Keymap
 ### GIT PR
 > _https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github_
 
+### Git Graph
+> _https://marketplace.visualstudio.com/items?itemName=mhutchie.git-graph_
+
 ## [Debug](https://github.com/FGAUTREAULT/cheatsheets-vscode/wiki/VSCode-Debug)
 > _https://code.visualstudio.com/docs/editor/debugging_
 
